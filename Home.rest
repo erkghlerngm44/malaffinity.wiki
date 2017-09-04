@@ -1,0 +1,3 @@
+Welcome to the malaffinity wiki!
+
+The `documentation <https://malaffinity.readthedocs.io/>`__ has everything you need to get started with this package.
